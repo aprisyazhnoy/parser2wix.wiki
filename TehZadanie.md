@@ -1,0 +1,1 @@
+[схема уточнение тех задания](https://photos.app.goo.gl/AY8a3YQh3WF7hE2h7)
